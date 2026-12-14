@@ -9,18 +9,17 @@
 
 <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=700&size=20&duration=2400&pause=800&color=FF3B3B&center=true&vCenter=true&width=850&lines=%24+java+-jar+backend.jar;%3E+Starting+Spring+Boot...;%3E+Loading+Spring+Security...;%3E+Connecting+PostgreSQL...;%3E+Deploying+with+Render...;%3E+HTTP+200+OK" alt="Backend Terminal Animation" />
 
-<br/><br/>
+<br/>
 
 <img src="./assets/contributions.svg" width="100%" alt="GitHub Contribution Animation" />
 
 <br/><br/>
 
 <a href="https://linkedin.com/in/kayo-albuquerque-39268b3a3">
-<img src="https://img.shields.io/badge/LinkedIn-990000?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LINKEDIN-990000?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-
 <a href="mailto:kayopinheiro5007@gmail.com">
-<img src="https://img.shields.io/badge/Email-B30000?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/EMAIL-B30000?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 </div>
@@ -43,47 +42,51 @@ I also work with frontend development, containerization, database management, an
 
 ---
 
-## 🧰 Technologies & Tools
-
-<div align="center">
+## 🧰 Tech Stack
 
 ### Backend
 
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven,python,fastapi" />
+![Java](https://img.shields.io/badge/JAVA-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/SPRING_BOOT-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/SPRING_SECURITY-6DB33F?style=flat&logo=springsecurity&logoColor=white)
+![Hibernate](https://img.shields.io/badge/HIBERNATE-59666C?style=flat&logo=hibernate&logoColor=white)
+![Maven](https://img.shields.io/badge/MAVEN-C71A36?style=flat&logo=apachemaven&logoColor=white)
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=flat&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FASTAPI-009688?style=flat&logo=fastapi&logoColor=white)
 
 ### Frontend
 
-<img src="https://skillicons.dev/icons?i=html,css,javascript,react,vite" />
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/REACT-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/VITE-646CFF?style=flat&logo=vite&logoColor=white)
 
 ### Databases
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql" />
+![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MYSQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Neon](https://img.shields.io/badge/NEON-00E599?style=flat&logo=neon&logoColor=black)
+![Flyway](https://img.shields.io/badge/FLYWAY-CC0200?style=flat&logo=flyway&logoColor=white)
 
-### DevOps & Infrastructure
+### Cloud & DevOps
 
-<img src="https://skillicons.dev/icons?i=docker,linux,ubuntu,nginx,git,github" />
+![Docker](https://img.shields.io/badge/DOCKER-2496ED?style=flat&logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/DOCKER_COMPOSE-2496ED?style=flat&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/LINUX-FCC624?style=flat&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/UBUNTU-E95420?style=flat&logo=ubuntu&logoColor=white)
+![Nginx](https://img.shields.io/badge/NGINX-009639?style=flat&logo=nginx&logoColor=white)
+![Git](https://img.shields.io/badge/GIT-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GITHUB-181717?style=flat&logo=github&logoColor=white)
+![Render](https://img.shields.io/badge/RENDER-46E3B7?style=flat&logo=render&logoColor=black)
 
-### Platforms & Tools
+### Tools
 
-<img src="https://skillicons.dev/icons?i=postman,idea,webstorm" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/Neon-PostgreSQL-00E599?style=for-the-badge&logo=neon&logoColor=black" />
-
-<img src="https://img.shields.io/badge/Render-Deployment-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
-
-</div>
-
-### Additional Technologies
-
-- Spring Security
-- Spring Data JPA and Spring MVC
-- JWT Authentication
-- MapStruct
-- Flyway
-- Docker Compose
-- SQL and Relational Database Modeling
+![Postman](https://img.shields.io/badge/POSTMAN-FF6C37?style=flat&logo=postman&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/INTELLIJ_IDEA-000000?style=flat&logo=intellijidea&logoColor=white)
+![WebStorm](https://img.shields.io/badge/WEBSTORM-000000?style=flat&logo=webstorm&logoColor=white)
+![MapStruct](https://img.shields.io/badge/MAPSTRUCT-2D6A4F?style=flat)
 
 ---
 
